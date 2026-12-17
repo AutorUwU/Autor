@@ -18,14 +18,15 @@ section{padding:42px 0 8px}
 .section-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
 .num{color:var(--red);font-weight:900;font-size:.85rem;letter-spacing:.1em}
 h2{font-size:1.35rem;letter-spacing:.04em;margin:0;text-transform:uppercase}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
 .card h3{margin:0 0 4px;font-size:1.08rem}
 .meta{color:var(--red);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 p{margin:8px 0;color:var(--muted)}
-.char{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:linear-gradient(135deg,#262d38,#14171d);margin-bottom:14px;display:block}
 .video{position:relative;width:100%;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:#000;margin-top:12px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video.empty{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#262d38,#14171d);border:1px dashed #505b6a;color:#b8c0cc;font-size:.85rem}
+.yt{display:inline-block;margin-top:8px;color:#fff;text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:2px;font-size:.85rem}
 .contact{background:var(--red);border-radius:12px;padding:24px;margin:28px 0 52px}
 .contact p{color:#fff}
 footer{border-top:1px solid var(--line);padding:20px 0 40px;color:#77818e;font-size:.8rem}
@@ -37,7 +38,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:#77818e;font-s
 <header class="top wrap">
   <div class="kicker">Portfólio de voz / Dublagem & interpretação</div>
   <h1>SEU NOME</h1>
-  <div class="subtitle">VOZ · PERSONAGENS · </div>
+  <div class="subtitle">VOZ · PERSONAGENS · PERFORMANCE</div>
   <div class="intro">
     <div class="eyebrow">Apresentação</div>
     <p>Olá! Este é meu portfólio de fandub, onde reúno minhas dublagens, personagens e projetos. Escreva aqui uma apresentação sua.</p>
@@ -46,13 +47,20 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:#77818e;font-s
 
 <main class="wrap">
 
+<!--
+  COMO COLOCAR UM VÍDEO:
+  Onde estiver <div class="video empty">...</div>, troque a linha inteira por:
+  <div class="video"><iframe src="https://www.youtube.com/embed/CODIGO_DO_VIDEO" title="Vídeo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  O CODIGO_DO_VIDEO é o que vem depois de v= no link do YouTube.
+-->
+
 <section>
   <div class="section-head"><span class="num">01 /</span><h2>Demonstração principal</h2></div>
   <div class="card">
     <div class="meta">Demo reel · vozes variadas</div>
     <h3>Minha melhor demonstração</h3>
     <p>Escreva aqui uma frase sobre o seu estilo de voz.</p>
-    <div class="video"><iframe src="https://www.youtube.com/embed/COLE_O_ID_DO_VIDEO_AQUI" allowfullscreen loading="lazy"></iframe></div>
+    <div class="video empty">Vídeo em breve</div>
   </div>
 </section>
 
@@ -60,35 +68,34 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:#77818e;font-s
   <div class="section-head"><span class="num">02 /</span><h2>Personagens</h2></div>
   <div class="grid">
 
-  <article class="card">
-    <div class="meta">Melty Blood</div>
-    <h3>Mario Gallo Bestino</h3>
-    <p>Voz energética · jovem</p>
-    <div class="video"><iframe src="https://www.youtube.com/embed/JE9H3K91UjY" allowfullscreen loading="lazy"></iframe></div>
-  </article>
+    <article class="card">
+      <div class="meta">Melty Blood</div>
+      <h3>Mario Gallo Bestino</h3>
+      <p>Voz energética · jovem</p>
+      <div class="video"><iframe src="https://www.youtube.com/embed/JE9H3K91UjY" title="Mario Gallo Bestino" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <a class="yt" href="https://www.youtube.com/watch?v=JE9H3K91UjY" target="_blank" rel="noopener">Abrir no YouTube</a>
+    </article>
 
-  <article class="card">
-      <img class="char" src="COLE_O_LINK_DA_IMAGEM_AQUI" alt="Megumi Fushiguro">
+    <article class="card">
       <div class="meta">Jujutsu Kaisen</div>
       <h3>Megumi Fushiguro</h3>
       <p>Voz contida · interpretação séria.</p>
-      <div class="video"><iframe src="https://www.youtube.com/embed/JE9H3K91UjY" allowfullscreen loading="lazy"></iframe></div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/JE9H3K91UjY" title="Megumi Fushiguro" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <a class="yt" href="https://www.youtube.com/watch?v=JE9H3K91UjY" target="_blank" rel="noopener">Abrir no YouTube</a>
     </article>
 
     <article class="card">
-      <img class="char" src="COLE_O_LINK_DA_IMAGEM_AQUI" alt="Satoru Gojo">
       <div class="meta">Jujutsu Kaisen</div>
       <h3>Satoru Gojo</h3>
       <p>Voz confiante · humor e presença.</p>
-      <div class="video"><iframe src="https://www.youtube.com/embed/COLE_O_ID_DO_VIDEO_AQUI" allowfullscreen loading="lazy"></iframe></div>
+      <div class="video empty">Vídeo em breve</div>
     </article>
 
     <article class="card">
-      <img class="char" src="COLE_O_LINK_DA_IMAGEM_AQUI" alt="Suguru Geto">
       <div class="meta">Jujutsu Kaisen</div>
       <h3>Suguru Geto</h3>
       <p>Voz calma e grave · interpretação dramática.</p>
-      <div class="video"><iframe src="https://www.youtube.com/embed/COLE_O_ID_DO_VIDEO_AQUI" allowfullscreen loading="lazy"></iframe></div>
+      <div class="video empty">Vídeo em breve</div>
     </article>
 
   </div>
@@ -100,12 +107,12 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:#77818e;font-s
     <article class="card">
       <h3>Cena / fandub 01</h3>
       <p>Descreva rapidamente o personagem e o projeto.</p>
-      <div class="video"><iframe src="https://www.youtube.com/embed/COLE_O_ID_DO_VIDEO_AQUI" allowfullscreen loading="lazy"></iframe></div>
+      <div class="video empty">Vídeo em breve</div>
     </article>
     <article class="card">
       <h3>Cena / fandub 02</h3>
       <p>Descreva rapidamente o personagem e o projeto.</p>
-      <div class="video"><iframe src="https://www.youtube.com/embed/COLE_O_ID_DO_VIDEO_AQUI" allowfullscreen loading="lazy"></iframe></div>
+      <div class="video empty">Vídeo em breve</div>
     </article>
   </div>
 </section>
